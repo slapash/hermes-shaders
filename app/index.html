@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hermes Shaders</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.min.js"></script>
+</head>
+<body>
+  <div id="app-shell">
+    <main id="canvas-wrap"></main>
+    <aside id="side-panel">
+      <div class="panel-section">
+        <h1>Hermes Shaders</h1>
+        <p class="muted">Conversational procedural visual studio</p>
+      </div>
+
+      <div class="panel-section">
+        <label for="chatInput">Creative direction</label>
+        <textarea id="chatInput" rows="4" placeholder="Make it feel like moonlight reflecting on water, calmer and more sacred."></textarea>
+        <div class="row">
+          <button id="sendBtn">Ask Hermes</button>
+          <button id="undoBtn" class="secondary">Undo</button>
+        </div>
+        <pre id="agentLog">Hermes is ready.</pre>
+      </div>
+
+      <div class="panel-section">
+        <h2>Presets</h2>
+        <div id="presetList" class="chip-list"></div>
+      </div>
+
+      <div class="panel-section">
+        <h2>Controls</h2>
+        <div id="controls"></div>
+      </div>
+    </aside>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
